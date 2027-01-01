@@ -1,0 +1,22 @@
+build/
+dist/
+release/
+skins/
+backup*/
+_backup*/
+__pycache__/
+*.pyc
+*.log
+*.blend1
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Working notes stay local
+docs/DESIGN.md
+docs/ACCURACY.md
+HANDBOOK-ENTRY.md
+docs/skin-preview/sdk/
+*.wav
+tools/compare.py
+tools/panel/*/chassis/print_*.png

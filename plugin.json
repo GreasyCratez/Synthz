@@ -1,0 +1,46 @@
+{
+  "name": "Synthz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Synz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "SYNTHZ",
+  "knobs": [
+    {
+      "parameter": 5,
+      "label": "Voice"
+    },
+    {
+      "parameter": 3,
+      "label": "Ctrl 1"
+    },
+    {
+      "parameter": 2,
+      "label": "Synth"
+    }
+  ],
+  "shiftKnobs": [
+    {
+      "parameter": 4,
+      "label": "Ctrl 2"
+    },
+    {
+      "parameter": 1,
+      "label": "Dry"
+    },
+    {
+      "parameter": 8,
+      "label": "Reso"
+    }
+  ],
+  "file32": "VST/synthz-arm32.so",
+  "file64": "VST/synthz-arm64.so",
+  "description": "Turns guitar, bass, keys or loops into nine polyphonic analogue-style synthesizers: Fat Poly, Fifths, Vibe Synth, Glide Lead, Mini Sweep, Fuzz Solo, Moon Bass, Strings and Six Voice. Chords work, no MIDI needed. Two controls that change job with the voice, plus Tone, Reso, Drive, Attack, Chorus, Space, Spread and a BENT page.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}
